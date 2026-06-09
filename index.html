@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Simple Product API Viewer</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header class="app-header">
+    <nav class="navbar">
+      <div class="brand">
+        <span class="brand-mark">API</span>
+        <div>
+          <h1>Simple Product API Viewer</h1>
+          <p>Learn frontend to backend data flow using JavaScript, PHP API, MySQL, and JSON.</p>
+        </div>
+      </div>
+    </nav>
+
+    <section class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">API Concept & Data Integration Overview</p>
+        <h2>Request data from backend, receive JSON response, and display it in the UI.</h2>
+        <p>
+          In this practice, teman-teman will use JavaScript to request product data from a PHP API.
+          The backend will read data from MySQL and return it as JSON.
+        </p>
+        <div class="hero-actions">
+          <button id="loadProductsBtn" class="btn btn-primary">Load Products</button>
+          <button id="clearBtn" class="btn btn-light">Clear Result</button>
+        </div>
+      </div>
+      <div class="flow-card">
+        <h3>Data Flow</h3>
+        <ol>
+          <li>Frontend sends request</li>
+          <li>PHP API receives request</li>
+          <li>Backend reads database</li>
+          <li>API returns JSON</li>
+          <li>JavaScript updates UI</li>
+        </ol>
+      </div>
+    </section>
+  </header>
+
+  <main class="container">
+    <section class="section-grid">
+      <div class="panel">
+        <div class="panel-header">
+          <div>
+            <p class="eyebrow">Response Handling</p>
+            <h2>Product List</h2>
+          </div>
+          <span id="productCount" class="badge">0 products</span>
+        </div>
+        <div id="message" class="message is-info">Click “Load Products” to request data from backend.</div>
+        <div id="productList" class="product-grid empty-state">
+          <p>Product data will appear here.</p>
+        </div>
+      </div>
+
+      <aside class="panel panel-dark">
+        <div class="panel-header">
+          <div>
+            <p class="eyebrow">JSON Overview</p>
+            <h2>Raw API Response</h2>
+          </div>
+        </div>
+        <pre id="jsonPreview">{
+  "message": "API response will appear here"
+}</pre>
+      </aside>
+    </section>
+
+    <section class="panel ai-panel">
+      <div>
+        <p class="eyebrow">AI API Integration Concept</p>
+        <h2>AI Suggestion Simulation</h2>
+        <p>
+          This is a mock example to show how an AI API integration flow works.
+          In a real project, backend sends a prompt to an AI service and returns the answer to frontend.
+        </p>
+      </div>
+      <div class="ai-actions">
+        <button id="aiSuggestionBtn" class="btn btn-secondary">Generate AI Suggestion</button>
+        <div id="aiResult" class="ai-result">AI suggestion will appear here.</div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>FlexLabs Software Engineering Program — API Concept Practice</p>
+  </footer>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
